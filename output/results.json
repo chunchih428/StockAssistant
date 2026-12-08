@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07 09:31:33",
+  "generated_at": "2026-12-08 11:44:13",
   "allocation": {
-    "total_value": 369608.7800000001,
-    "total_pnl": 27727.550410000003,
+    "total_value": 359339.38000000006,
+    "total_pnl": 17458.150410000002,
     "cash": 44335.03,
     "portfolio_risk": {
-      "hhi": 0.0889,
+      "hhi": 0.0877,
       "hhi_label": "適度集中",
-      "top1_concentration": 13.3,
-      "top3_concentration": 34.2,
-      "top5_concentration": 49.8,
-      "effective_leverage": 0.88,
-      "portfolio_beta": 1.63
+      "top1_concentration": 12.3,
+      "top3_concentration": 33.7,
+      "top5_concentration": 49.2,
+      "effective_leverage": 0.877,
+      "portfolio_beta": 1.62
     }
   },
   "results": [
@@ -21,10 +21,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 3
       },
-      "current_price": 254.52,
+      "current_price": 255.26,
       "analysis": "",
       "news_count": 20
     },
@@ -37,7 +37,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 248.05,
+      "current_price": 243.23,
       "analysis": "",
       "news_count": 10
     },
@@ -50,7 +50,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 267.31,
+      "current_price": 245.47,
       "analysis": "",
       "news_count": 20
     },
@@ -63,7 +63,7 @@
         "technical": 3,
         "risk": 3
       },
-      "current_price": 285.39,
+      "current_price": 287.75,
       "analysis": "",
       "news_count": 20
     },
@@ -76,7 +76,7 @@
         "technical": 1,
         "risk": 2
       },
-      "current_price": 27.55,
+      "current_price": 26.96,
       "analysis": "",
       "news_count": 20
     },
@@ -86,10 +86,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 1,
+        "technical": 2,
         "risk": 3
       },
-      "current_price": 450.0,
+      "current_price": 458.57,
       "analysis": "",
       "news_count": 20
     },
@@ -102,7 +102,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 138.81,
+      "current_price": 130.87,
       "analysis": "",
       "news_count": 20
     },
@@ -115,7 +115,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 177.92,
+      "current_price": 177.56,
       "analysis": "",
       "news_count": 20
     },
@@ -125,10 +125,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 3,
+        "technical": 2,
         "risk": 3
       },
-      "current_price": 654.41,
+      "current_price": 644.16,
       "analysis": "",
       "news_count": 19
     },
@@ -138,10 +138,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 1,
-        "technical": 5,
+        "technical": 3,
         "risk": 2
       },
-      "current_price": 410.65,
+      "current_price": 368.12,
       "analysis": "",
       "news_count": 20
     },
@@ -151,10 +151,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 3,
+        "technical": 2,
         "risk": 3
       },
-      "current_price": 669.37,
+      "current_price": 662.89,
       "analysis": "",
       "news_count": 20
     },
@@ -167,7 +167,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 215.51,
+      "current_price": 195.27,
       "analysis": "",
       "news_count": 14
     },
@@ -177,10 +177,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 3
       },
-      "current_price": 342.78,
+      "current_price": 328.21,
       "analysis": "",
       "news_count": 20
     },
@@ -191,9 +191,9 @@
       "scores": {
         "fundamental": 5,
         "technical": 3,
-        "risk": 2
+        "risk": 3
       },
-      "current_price": 625.7,
+      "current_price": 650.6,
       "analysis": "",
       "news_count": 20
     },
@@ -206,7 +206,7 @@
         "technical": 1,
         "risk": 1
       },
-      "current_price": 29.31,
+      "current_price": 30.42,
       "analysis": "",
       "news_count": 0
     },
@@ -219,7 +219,7 @@
         "technical": 2,
         "risk": 3
       },
-      "current_price": 727.08,
+      "current_price": 678.12,
       "analysis": "",
       "news_count": 20
     },
@@ -232,7 +232,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 384.01,
+      "current_price": 362.3,
       "analysis": "",
       "news_count": 20
     },
@@ -245,7 +245,7 @@
         "technical": 3,
         "risk": 3
       },
-      "current_price": 172.42,
+      "current_price": 172.51,
       "analysis": "",
       "news_count": 20
     },
@@ -258,7 +258,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 654.85,
+      "current_price": 622.69,
       "analysis": "",
       "news_count": 11
     },
@@ -271,7 +271,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 235.6,
+      "current_price": 221.81,
       "analysis": "",
       "news_count": 7
     },
@@ -281,10 +281,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 5,
-        "technical": 2,
+        "technical": 1,
         "risk": 3
       },
-      "current_price": 48.07,
+      "current_price": 46.07,
       "analysis": "",
       "news_count": 8
     },
@@ -297,7 +297,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 84.46,
+      "current_price": 83.49,
       "analysis": "",
       "news_count": 20
     },
@@ -310,7 +310,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 270.61,
+      "current_price": 268.08,
       "analysis": "",
       "news_count": 20
     },
@@ -323,7 +323,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 53.54,
+      "current_price": 53.71,
       "analysis": "",
       "news_count": 20
     },
@@ -336,7 +336,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 56.11,
+      "current_price": 54.2,
       "analysis": "",
       "news_count": 2
     },
@@ -349,7 +349,7 @@
         "technical": 5,
         "risk": 4
       },
-      "current_price": 232.74,
+      "current_price": 230.245,
       "analysis": "",
       "news_count": 20
     },
@@ -362,7 +362,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 102.25,
+      "current_price": 94.99,
       "analysis": "",
       "news_count": 20
     },
@@ -375,7 +375,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 31.49,
+      "current_price": 29.64,
       "analysis": "",
       "news_count": 7
     },
@@ -386,9 +386,9 @@
       "scores": {
         "fundamental": 5,
         "technical": 2,
-        "risk": 2
+        "risk": 1
       },
-      "current_price": 201.43,
+      "current_price": 186.61,
       "analysis": "",
       "news_count": 20
     },
@@ -401,7 +401,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 161.39,
+      "current_price": 153.85,
       "analysis": "",
       "news_count": 19
     },
@@ -414,7 +414,7 @@
         "technical": 3,
         "risk": 4
       },
-      "current_price": 49.99,
+      "current_price": 48.86,
       "analysis": "",
       "news_count": 5
     },
@@ -427,7 +427,7 @@
         "technical": 4,
         "risk": 5
       },
-      "current_price": 345.87,
+      "current_price": 349.46,
       "analysis": "",
       "news_count": 20
     },
@@ -440,7 +440,7 @@
         "technical": 5,
         "risk": 3
       },
-      "current_price": 32.27,
+      "current_price": 31.55,
       "analysis": "",
       "news_count": 4
     },
@@ -453,7 +453,7 @@
         "technical": 5,
         "risk": 3
       },
-      "current_price": 22.73,
+      "current_price": 22.15,
       "analysis": "",
       "news_count": 1
     },
@@ -466,7 +466,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 149.66,
+      "current_price": 147.14,
       "analysis": "",
       "news_count": 9
     },
@@ -479,7 +479,7 @@
         "technical": 3,
         "risk": 4
       },
-      "current_price": 395.9,
+      "current_price": 395.88,
       "analysis": "",
       "news_count": 18
     },
@@ -492,7 +492,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 25.19,
+      "current_price": 24.66,
       "analysis": "",
       "news_count": 2
     },
@@ -505,7 +505,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 317.18,
+      "current_price": 310.22,
       "analysis": "",
       "news_count": 20
     },
@@ -518,7 +518,7 @@
         "technical": 3,
         "risk": 4
       },
-      "current_price": 466.61,
+      "current_price": 455.14,
       "analysis": "",
       "news_count": 20
     },
@@ -531,7 +531,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 57.98,
+      "current_price": 58.98,
       "analysis": "",
       "news_count": 20
     },
@@ -544,7 +544,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 105.62,
+      "current_price": 103.18,
       "analysis": "",
       "news_count": 0
     },
@@ -554,10 +554,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 4,
+        "technical": 5,
         "risk": 3
       },
-      "current_price": 86.14,
+      "current_price": 86.29,
       "analysis": "",
       "news_count": 0
     },
@@ -567,10 +567,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 2,
+        "technical": 1,
         "risk": 2
       },
-      "current_price": 218.6,
+      "current_price": 214.91,
       "analysis": "",
       "news_count": 0
     },
@@ -583,7 +583,7 @@
         "technical": 2,
         "risk": 3
       },
-      "current_price": 350.09,
+      "current_price": 339.26,
       "analysis": "",
       "news_count": 0
     },
@@ -596,7 +596,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 11.2,
+      "current_price": 11.07,
       "analysis": "",
       "news_count": 0
     },
@@ -609,7 +609,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 241.85,
+      "current_price": 237.82,
       "analysis": "",
       "news_count": 0
     },
@@ -622,7 +622,7 @@
         "technical": 5,
         "risk": 4
       },
-      "current_price": 129.68,
+      "current_price": 128.36,
       "analysis": "",
       "news_count": 0
     },
@@ -635,7 +635,7 @@
         "technical": 4,
         "risk": 2
       },
-      "current_price": 108.82,
+      "current_price": 107.22,
       "analysis": "",
       "news_count": 0
     },
@@ -648,7 +648,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 321.6,
+      "current_price": 312.06,
       "analysis": "",
       "news_count": 0
     },
@@ -661,7 +661,7 @@
         "technical": 2,
         "risk": 3
       },
-      "current_price": 451.14,
+      "current_price": 428.69,
       "analysis": "",
       "news_count": 0
     },
@@ -674,7 +674,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 33.31,
+      "current_price": 31.63,
       "analysis": "",
       "news_count": 0
     },
@@ -687,7 +687,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 14.49,
+      "current_price": 13.18,
       "analysis": "",
       "news_count": 0
     },
@@ -700,7 +700,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 387.49,
+      "current_price": 389.04,
       "analysis": "",
       "news_count": 0
     },
@@ -710,10 +710,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 3,
+        "technical": 2,
         "risk": 1
       },
-      "current_price": 4.48,
+      "current_price": 4.05,
       "analysis": "",
       "news_count": 0
     },
@@ -726,7 +726,7 @@
         "technical": 1,
         "risk": 3
       },
-      "current_price": 292.62,
+      "current_price": 290.14,
       "analysis": "",
       "news_count": 0
     },
@@ -745,10 +745,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 4,
+        "technical": 3,
         "risk": 2
       },
-      "current_price": 16.19,
+      "current_price": 16.4,
       "analysis": "",
       "news_count": 0
     },
@@ -761,7 +761,7 @@
         "technical": 1,
         "risk": 2
       },
-      "current_price": 180.23,
+      "current_price": 180.21,
       "analysis": "",
       "news_count": 0
     },
@@ -771,10 +771,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 3,
+        "technical": 2,
         "risk": 1
       },
-      "current_price": 47.94,
+      "current_price": 45.23,
       "analysis": "",
       "news_count": 0
     },
@@ -787,7 +787,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 52.64,
+      "current_price": 52.55,
       "analysis": "",
       "news_count": 0
     },
@@ -800,7 +800,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 186.54,
+      "current_price": 174.64,
       "analysis": "",
       "news_count": 0
     },
@@ -810,10 +810,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 2,
+        "technical": 1,
         "risk": 3
       },
-      "current_price": 576.36,
+      "current_price": 504.49,
       "analysis": "",
       "news_count": 0
     },
@@ -826,7 +826,7 @@
         "technical": 3,
         "risk": 3
       },
-      "current_price": 355.17,
+      "current_price": 334.14,
       "analysis": "",
       "news_count": 0
     },
@@ -839,7 +839,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 3.94,
+      "current_price": 3.45,
       "analysis": "",
       "news_count": 0
     },
@@ -852,7 +852,7 @@
         "technical": 2,
         "risk": 3
       },
-      "current_price": 55.28,
+      "current_price": 54.71,
       "analysis": "",
       "news_count": 0
     },
@@ -865,7 +865,7 @@
         "technical": 4,
         "risk": 5
       },
-      "current_price": 132.17,
+      "current_price": 132.09,
       "analysis": "",
       "news_count": 0
     },
@@ -875,10 +875,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 2,
+        "technical": 1,
         "risk": 1
       },
-      "current_price": 188.18,
+      "current_price": 177.5,
       "analysis": "",
       "news_count": 0
     },
@@ -891,7 +891,7 @@
         "technical": 2,
         "risk": 4
       },
-      "current_price": 108.01,
+      "current_price": 109.52,
       "analysis": "",
       "news_count": 0
     },
@@ -904,7 +904,7 @@
         "technical": 3,
         "risk": 3
       },
-      "current_price": 669.82,
+      "current_price": 651.76,
       "analysis": "",
       "news_count": 0
     },
@@ -917,7 +917,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 21.88,
+      "current_price": 21.13,
       "analysis": "",
       "news_count": 0
     },
@@ -930,7 +930,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 159.35,
+      "current_price": 152.73,
       "analysis": "",
       "news_count": 0
     },
@@ -940,10 +940,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 5,
+        "technical": 3,
         "risk": 5
       },
-      "current_price": 109.97,
+      "current_price": 107.33,
       "analysis": "",
       "news_count": 0
     },
@@ -953,10 +953,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 2,
+        "technical": 3,
         "risk": 4
       },
-      "current_price": 80.78,
+      "current_price": 82.45,
       "analysis": "",
       "news_count": 0
     },
@@ -969,7 +969,7 @@
         "technical": 4,
         "risk": 2
       },
-      "current_price": 11.98,
+      "current_price": 12.11,
       "analysis": "",
       "news_count": 0
     },
@@ -979,10 +979,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 5,
+        "technical": 4,
         "risk": 4
       },
-      "current_price": 47.35,
+      "current_price": 47.03,
       "analysis": "",
       "news_count": 0
     },
@@ -995,7 +995,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 0.1075,
+      "current_price": 0.0957,
       "analysis": "",
       "news_count": 0
     },
@@ -1008,7 +1008,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 1183.17,
+      "current_price": 1138.7,
       "analysis": "",
       "news_count": 0
     },
@@ -1018,10 +1018,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 79.83,
+      "current_price": 76.47,
       "analysis": "",
       "news_count": 0
     },
@@ -1034,7 +1034,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 21.9,
+      "current_price": 20.33,
       "analysis": "",
       "news_count": 0
     },
@@ -1047,7 +1047,7 @@
         "technical": 3,
         "risk": 4
       },
-      "current_price": 178.25,
+      "current_price": 168.39,
       "analysis": "",
       "news_count": 0
     },
@@ -1057,10 +1057,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 100.62,
+      "current_price": 100.47,
       "analysis": "",
       "news_count": 0
     },
@@ -1073,7 +1073,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 785.17,
+      "current_price": 731.42,
       "analysis": "",
       "news_count": 0
     },
@@ -1086,7 +1086,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 84.39,
+      "current_price": 84.35,
       "analysis": "",
       "news_count": 0
     },
@@ -1099,7 +1099,7 @@
         "technical": 5,
         "risk": 2
       },
-      "current_price": 15.97,
+      "current_price": 15.66,
       "analysis": "",
       "news_count": 0
     },
@@ -1112,7 +1112,7 @@
         "technical": 5,
         "risk": 3
       },
-      "current_price": 15.28,
+      "current_price": 15.2,
       "analysis": "",
       "news_count": 0
     },
@@ -1122,10 +1122,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 3
       },
-      "current_price": 46.22,
+      "current_price": 43.97,
       "analysis": "",
       "news_count": 0
     },
@@ -1138,7 +1138,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 31.5,
+      "current_price": 31.23,
       "analysis": "",
       "news_count": 0
     },
@@ -1160,7 +1160,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 193.52,
+      "current_price": 183.39,
       "analysis": "",
       "news_count": 0
     },
@@ -1170,10 +1170,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 2,
+        "technical": 3,
         "risk": 2
       },
-      "current_price": 58.51,
+      "current_price": 55.64,
       "analysis": "",
       "news_count": 0
     },
@@ -1183,10 +1183,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 5,
-        "technical": 2,
+        "technical": 1,
         "risk": 2
       },
-      "current_price": 276.65,
+      "current_price": 273.77,
       "analysis": "",
       "news_count": 0
     },
@@ -1199,7 +1199,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 30.99,
+      "current_price": 31.21,
       "analysis": "",
       "news_count": 0
     },
@@ -1212,7 +1212,7 @@
         "technical": 2,
         "risk": 2
       },
-      "current_price": 145.65,
+      "current_price": 140.18,
       "analysis": "",
       "news_count": 0
     },
@@ -1225,7 +1225,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 2.75,
+      "current_price": 2.36,
       "analysis": "",
       "news_count": 0
     },
@@ -1238,7 +1238,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 196.5,
+      "current_price": 190.42,
       "analysis": "",
       "news_count": 0
     },
@@ -1248,10 +1248,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 2,
+        "technical": 1,
         "risk": 1
       },
-      "current_price": 260.09,
+      "current_price": 257.13,
       "analysis": "",
       "news_count": 0
     },
@@ -1264,7 +1264,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 208.82,
+      "current_price": 201.57,
       "analysis": "",
       "news_count": 0
     },
@@ -1274,10 +1274,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 4,
+        "technical": 3,
         "risk": 3
       },
-      "current_price": 1339.74,
+      "current_price": 1307.28,
       "analysis": "",
       "news_count": 0
     },
@@ -1287,10 +1287,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 2,
+        "technical": 3,
         "risk": 2
       },
-      "current_price": 151.91,
+      "current_price": 146.71,
       "analysis": "",
       "news_count": 0
     },
@@ -1300,10 +1300,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 1,
-        "technical": 1,
+        "technical": 2,
         "risk": 1
       },
-      "current_price": 64.4,
+      "current_price": 65.07,
       "analysis": "",
       "news_count": 0
     },
@@ -1314,9 +1314,9 @@
       "scores": {
         "fundamental": 2,
         "technical": 4,
-        "risk": 3
+        "risk": 4
       },
-      "current_price": 41.96,
+      "current_price": 42.09,
       "analysis": "",
       "news_count": 0
     },
@@ -1326,10 +1326,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 2,
+        "technical": 3,
         "risk": 1
       },
-      "current_price": 181.06,
+      "current_price": 170.13,
       "analysis": "",
       "news_count": 0
     },
@@ -1342,7 +1342,7 @@
         "technical": 5,
         "risk": 4
       },
-      "current_price": 87.44,
+      "current_price": 87.03,
       "analysis": "",
       "news_count": 0
     },
@@ -1352,10 +1352,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 1,
-        "technical": 2,
+        "technical": 1,
         "risk": 1
       },
-      "current_price": 8.57,
+      "current_price": 7.825,
       "analysis": "",
       "news_count": 0
     },
@@ -1368,7 +1368,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 0.7683,
+      "current_price": 0.77,
       "analysis": "",
       "news_count": 0
     },
@@ -1381,7 +1381,7 @@
         "technical": 4,
         "risk": 2
       },
-      "current_price": 99.39,
+      "current_price": 98.69,
       "analysis": "",
       "news_count": 0
     },
@@ -1394,7 +1394,7 @@
         "technical": 4,
         "risk": 1
       },
-      "current_price": 3.53,
+      "current_price": 3.39,
       "analysis": "",
       "news_count": 0
     },
@@ -1407,7 +1407,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 228.41,
+      "current_price": 208.74,
       "analysis": "",
       "news_count": 0
     },
@@ -1420,7 +1420,7 @@
         "technical": 4,
         "risk": 2
       },
-      "current_price": 93.84,
+      "current_price": 92.53,
       "analysis": "",
       "news_count": 0
     },
@@ -1430,10 +1430,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 1
       },
-      "current_price": 188.83,
+      "current_price": 178.15,
       "analysis": "",
       "news_count": 0
     },
@@ -1459,7 +1459,7 @@
         "technical": 1,
         "risk": 1
       },
-      "current_price": 97.52,
+      "current_price": 94.8,
       "analysis": "",
       "news_count": 0
     },
@@ -1472,7 +1472,7 @@
         "technical": 1,
         "risk": 2
       },
-      "current_price": 10.44,
+      "current_price": 10.32,
       "analysis": "",
       "news_count": 0
     },
@@ -1485,7 +1485,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 14.57,
+      "current_price": 14.36,
       "analysis": "",
       "news_count": 0
     },
@@ -1498,7 +1498,7 @@
         "technical": 4,
         "risk": 2
       },
-      "current_price": 20.84,
+      "current_price": 20.26,
       "analysis": "",
       "news_count": 0
     },
@@ -1508,10 +1508,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 5,
+        "technical": 4,
         "risk": 4
       },
-      "current_price": 35.82,
+      "current_price": 35.62,
       "analysis": "",
       "news_count": 0
     },
@@ -1524,7 +1524,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 67.3,
+      "current_price": 64.15,
       "analysis": "",
       "news_count": 0
     },
@@ -1537,7 +1537,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 36.79,
+      "current_price": 35.71,
       "analysis": "",
       "news_count": 0
     },
@@ -1556,10 +1556,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 115.47,
+      "current_price": 110.45,
       "analysis": "",
       "news_count": 0
     },
@@ -1569,10 +1569,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 2,
+        "technical": 1,
         "risk": 2
       },
-      "current_price": 161.97,
+      "current_price": 155.93,
       "analysis": "",
       "news_count": 0
     },
@@ -1582,10 +1582,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 4,
-        "risk": 3
+        "technical": 3,
+        "risk": 2
       },
-      "current_price": 122.65,
+      "current_price": 110.47,
       "analysis": "",
       "news_count": 0
     },
@@ -1595,10 +1595,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 5,
-        "technical": 2,
+        "technical": 3,
         "risk": 1
       },
-      "current_price": 97.39,
+      "current_price": 96.57,
       "analysis": "",
       "news_count": 0
     },
@@ -1608,10 +1608,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 12.31,
+      "current_price": 11.84,
       "analysis": "",
       "news_count": 0
     },
@@ -1621,10 +1621,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 2,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 75.46,
+      "current_price": 72.64,
       "analysis": "",
       "news_count": 0
     },
@@ -1637,7 +1637,7 @@
         "technical": 4,
         "risk": 3
       },
-      "current_price": 492.57,
+      "current_price": 489.66,
       "analysis": "",
       "news_count": 0
     },
@@ -1650,7 +1650,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 3.97,
+      "current_price": 4.0,
       "analysis": "",
       "news_count": 0
     },
@@ -1660,10 +1660,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 3,
-        "technical": 3,
+        "technical": 2,
         "risk": 1
       },
-      "current_price": 24.53,
+      "current_price": 23.08,
       "analysis": "",
       "news_count": 0
     },
@@ -1676,7 +1676,7 @@
         "technical": 2,
         "risk": 1
       },
-      "current_price": 3.56,
+      "current_price": 3.24,
       "analysis": "",
       "news_count": 0
     },
@@ -1689,7 +1689,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 5.37,
+      "current_price": 5.32,
       "analysis": "",
       "news_count": 0
     },
@@ -1699,10 +1699,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 5,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 102.46,
+      "current_price": 90.83,
       "analysis": "",
       "news_count": 0
     },
@@ -1712,10 +1712,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 4,
-        "technical": 4,
+        "technical": 3,
         "risk": 3
       },
-      "current_price": 293.19,
+      "current_price": 282.53,
       "analysis": "",
       "news_count": 0
     },
@@ -1728,7 +1728,7 @@
         "technical": 1,
         "risk": 2
       },
-      "current_price": 406.45,
+      "current_price": 399.9,
       "analysis": "",
       "news_count": 0
     },
@@ -1739,9 +1739,9 @@
       "scores": {
         "fundamental": 2,
         "technical": 5,
-        "risk": 4
+        "risk": 5
       },
-      "current_price": 95.82,
+      "current_price": 95.52,
       "analysis": "",
       "news_count": 0
     },
@@ -1754,7 +1754,7 @@
         "technical": 3,
         "risk": 1
       },
-      "current_price": 301.53,
+      "current_price": 282.42,
       "analysis": "",
       "news_count": 0
     },
@@ -1764,10 +1764,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 1,
-        "technical": 3,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 74.34,
+      "current_price": 73.34,
       "analysis": "",
       "news_count": 0
     },
@@ -1780,7 +1780,7 @@
         "technical": 2,
         "risk": 3
       },
-      "current_price": 188.73,
+      "current_price": 182.08,
       "analysis": "",
       "news_count": 0
     },
@@ -1793,7 +1793,7 @@
         "technical": 2,
         "risk": 5
       },
-      "current_price": 282.19,
+      "current_price": 274.31,
       "analysis": "",
       "news_count": 0
     },
@@ -1806,7 +1806,7 @@
         "technical": 3,
         "risk": 3
       },
-      "current_price": 432.22,
+      "current_price": 414.21,
       "analysis": "",
       "news_count": 0
     },
@@ -1817,9 +1817,9 @@
       "scores": {
         "fundamental": 3,
         "technical": 5,
-        "risk": 5
+        "risk": 4
       },
-      "current_price": 337.42,
+      "current_price": 326.41,
       "analysis": "",
       "news_count": 0
     },
@@ -1832,7 +1832,7 @@
         "technical": 3,
         "risk": 2
       },
-      "current_price": 315.64,
+      "current_price": 298.83,
       "analysis": "",
       "news_count": 0
     },
@@ -1842,10 +1842,10 @@
       "confidence": null,
       "scores": {
         "fundamental": 1,
-        "technical": 4,
+        "technical": 2,
         "risk": 2
       },
-      "current_price": 30.87,
+      "current_price": 30.0,
       "analysis": "",
       "news_count": 0
     },
@@ -1858,7 +1858,7 @@
         "technical": 4,
         "risk": 4
       },
-      "current_price": 81.76,
+      "current_price": 80.91,
       "analysis": "",
       "news_count": 0
     },
@@ -1871,7 +1871,7 @@
         "technical": 4,
         "risk": 2
       },
-      "current_price": 296.94,
+      "current_price": 273.85,
       "analysis": "",
       "news_count": 0
     }
